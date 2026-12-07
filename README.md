@@ -2,6 +2,16 @@
 
 Welcome! You can use my personal Muse invite code when you join Muse AI.
 
+## 📣 Latest Update — 7 December 2026
+
+Still sharing my Muse invite code with new users: **`A9TGSW`**
+
+I first posted this code on 6 December 2026, and it is still open for new sign-ups as of this update. Spots on a personal invite code are limited, so if you are creating a new Muse account, redeem it as soon as you can — remember, the code only works **within 48 hours of creating your account** (Settings → Redeem token in the app, or Settings → General → Usage on the web).
+
+Already joined more than 48 hours ago? The code will not work on an existing account — that is a Muse platform rule, not a problem with the code.
+
+Good luck, and welcome to Muse! 🎁
+
 ## 🎁 Invite Code
 
 # `A9TGSW`
